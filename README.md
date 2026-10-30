@@ -1,4 +1,4 @@
-# Lowe's (lowes)
+# Lowe's
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,63 +66,118 @@
 
 Lowe's Companies, Inc. is an American retail company specializing in home improvement. Lowe's operates a developer portal built on Microsoft Azure API Management that provides partners and developers access to product, inventory, pricing, and store APIs for integration with Lowe's retail operations. Discover APIs, learn how to use them, try them out interactively, and sign up to acquire keys.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/lowes/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/lowes/refs/heads/main/apis.yml)
+**Areas:** E-Commerce · Home Improvement · Product · Retail · Fortune 100
 
-## Scope
+## Lowe's on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for Lowe's is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lowes/](https://apis.io/providers/lowes/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (3)
 
-- Ecommerce
-- Home Improvement
-- Products
-- Retail
+- [Lowe's Inventory API](https://apis.io/apis/lowes/lowes-inventory-api/) — Check product availability and stock levels.
+- [Lowe's Products API](https://apis.io/apis/lowes/lowes-products-api/) — Search and retrieve product information.
+- [Lowe's Stores API](https://apis.io/apis/lowes/lowes-stores-api/) — Access store location and information data.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-21
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Lowe's Product API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Lowe's Product API provides programmatic access to Lowe's product catalog, inventory, and pricing data. Built on Microsoft Azure API Management, the Lowe's developer portal allows partners and developers to discover APIs, learn how to use them, test them interactively, and obtain API keys. The platform supports integration with Lowe's home improvement retail operations.
+- [Lowes Agentic Access](https://apis.io/agentic-access/lowes/lowes-agentic-access/)
 
-- **Human URL:** [https://portal.apim.lowes.com/](https://portal.apim.lowes.com/)
-- **Base URL:** `https://apis.lowes.com`
+#### Collections (4)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- Ecommerce
-- Home Improvement
-- Inventory
-- Products
-- Retail
-- Stores
+- [Lowe's Product Inventory API](https://apis.io/collections/lowes/open-lowes-inventory-api/)
+- [Lowe's Product API](https://apis.io/collections/lowes/open-lowes-product-api/)
+- [Lowe's Product Inventory Products API](https://apis.io/collections/lowes/open-lowes-products-api/)
+- [Lowe's Product Inventory Stores API](https://apis.io/collections/lowes/open-lowes-stores-api/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://portal.apim.lowes.com/apis)
-- [OpenAPI](openapi/lowes-product-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/lowes-product-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/lowes-product-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Sign Up](https://portal.apim.lowes.com/signup)
-- [Login](https://portal.apim.lowes.com/signin)
+Authentication, trust centre, and vulnerability disclosure.
 
-## Common Properties
+- [Lowes Authentication](https://apis.io/security/lowes/lowes-authentication/)
+- [Lowes Domain Security](https://apis.io/security/lowes/lowes-domain-security/)
 
-- [GitHub Organization](https://github.com/lowes)
-- [LinkedIn](https://www.linkedin.com/company/lowes)
-- [Portal](https://portal.apim.lowes.com/)
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lowes Plans Pricing](https://apis.io/plans/lowes/lowes-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Lowes Rate Limits](https://apis.io/rate-limits/lowes/lowes-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Lowes Finops](https://apis.io/finops/lowes/lowes-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.lowes.com/)
-- [Sign Up](https://portal.apim.lowes.com/signup)
-- [Login](https://portal.apim.lowes.com/signin)
+- [GitHub](https://github.com/lowes)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 44.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 11.8 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lowes/](https://apis.io/providers/lowes/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lowe's: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lowes/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
