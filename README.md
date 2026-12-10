@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Lowes Agentic Access](https://apis.io/agentic-access/lowes/lowes-agentic-access/)
+- [Lowe's Agentic Access](https://apis.io/agentic-access/lowes/lowes-agentic-access/)
 
 #### Collections (4)
 
@@ -97,52 +97,66 @@ Postman and Open Collection request collections.
 - [Lowe's Product Inventory Products API](https://apis.io/collections/lowes/open-lowes-products-api/)
 - [Lowe's Product Inventory Stores API](https://apis.io/collections/lowes/open-lowes-stores-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Lowe's Products Api Certification Overlay](https://apis.io/overlays/lowes/lowes-products-api-certification-overlay/)
+- [Lowe's Stores Api Certification Overlay](https://apis.io/overlays/lowes/lowes-stores-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lowe's API Rules](https://apis.io/rules/lowes/lowes-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Lowes Authentication](https://apis.io/security/lowes/lowes-authentication/)
-- [Lowes Domain Security](https://apis.io/security/lowes/lowes-domain-security/)
+- [Lowe's Authentication](https://apis.io/security/lowes/lowes-authentication/)
+- [Lowe's Domain Security](https://apis.io/security/lowes/lowes-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Lowes Plans Pricing](https://apis.io/plans/lowes/lowes-plans-pricing/)
+- [Lowe's Plans Pricing](https://apis.io/plans/lowes/lowes-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Lowes Rate Limits](https://apis.io/rate-limits/lowes/lowes-rate-limits/)
+- [Lowe's Rate Limits](https://apis.io/rate-limits/lowes/lowes-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Lowes Finops](https://apis.io/finops/lowes/lowes-finops/)
+- [Lowe's Finops](https://apis.io/finops/lowes/lowes-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.lowes.com/)
+- [Documentation](https://developer.lowes.com/)
 - [GitHub](https://github.com/lowes)
 
 ## API Evangelist rating
 
-**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 50.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 11.8 |
+| Access clarity | 14.9 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,8 +179,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lowes/](https://apis.io/providers/lowes/).
 
