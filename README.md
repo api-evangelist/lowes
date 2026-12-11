@@ -141,6 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.lowes.com/)
 - [Documentation](https://developer.lowes.com/)
+- [API reference](https://developer.lowes.com/)
 - [GitHub](https://github.com/lowes)
 
 ## API Evangelist rating
